@@ -24,32 +24,43 @@
 
 <table>
   <tr>
-    <td width="33.3%" valign="top">
+    <td width="50%" valign="top">
       <a href="https://github.com/0003-team/pulse-edge"><b>⚡ PulseEdge</b></a>
       <br />
-      <code>Workers</code> · <code>D1</code> · <code>React</code>
+      <code>Cloudflare Workers</code> · <code>D1</code> · <code>React 19</code>
       <br /><br />
       Serverless Uptime, Heartbeat &amp; API Monitoring Platform with 90-day bars, Resend alerts, maintenance windows &amp; SVG badges.
       <br /><br />
       <a href="https://github.com/0003-team/pulse-edge">View Repo →</a>
     </td>
-    <td width="33.3%" valign="top">
+    <td width="50%" valign="top">
       <a href="https://github.com/0003-team/snaplink"><b>🔗 SnapLink</b></a>
       <br />
-      <code>Workers</code> · <code>D1</code> · <code>QR</code>
+      <code>Cloudflare Workers</code> · <code>D1</code> · <code>QR Code</code>
       <br /><br />
       Serverless Edge URL Shortener with custom slugs, PBKDF2 password locks, expiry, offline QR codes &amp; 14-day click analytics.
       <br /><br />
       <a href="https://github.com/0003-team/snaplink">View Repo →</a>
     </td>
-    <td width="33.3%" valign="top">
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
       <a href="https://github.com/0003-team/pdfvault"><b>📄 PDFVault</b></a>
       <br />
-      <code>100% Offline</code> · <code>Zero Upload</code>
+      <code>100% Offline</code> · <code>Zero Upload</code> · <code>Browser</code>
       <br /><br />
       Privacy-first browser PDF suite with 10 tools: Merge, Split, Protect, Unlock, Compress, Watermark, Page Numbers, Convert &amp; Clean.
       <br /><br />
       <a href="https://github.com/0003-team/pdfvault">View Repo →</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/0003-team/filoo"><b>🖥️ Filoo</b></a>
+      <br />
+      <code>Windows Portable .EXE</code> · <code>Electron</code> · <code>FFmpeg</code>
+      <br /><br />
+      Offline universal desktop file converter for Images, multi-size ICO, Audio, Video (1-click FFmpeg), Excel, CSV, JSON &amp; Markdown.
+      <br /><br />
+      <a href="https://github.com/0003-team/filoo">View Repo →</a>
     </td>
   </tr>
 </table>
