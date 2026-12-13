@@ -1,0 +1,144 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="0003 Team — Open-Source Product Studio">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#09090B"/>
+      <stop offset="55%" stop-color="#0D1117"/>
+      <stop offset="100%" stop-color="#09090B"/>
+    </linearGradient>
+
+    <radialGradient id="glowLeft" cx="18%" cy="28%" r="48%">
+      <stop offset="0%" stop-color="#10B981" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#10B981" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="glowRight" cx="84%" cy="72%" r="45%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.15"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="pulseStroke" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#10B981" stop-opacity="0"/>
+      <stop offset="25%" stop-color="#10B981" stop-opacity="0.9"/>
+      <stop offset="55%" stop-color="#38BDF8" stop-opacity="1"/>
+      <stop offset="85%" stop-color="#10B981" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#10B981" stop-opacity="0"/>
+    </linearGradient>
+
+    <pattern id="dotGrid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#27272A" opacity="0.8"/>
+    </pattern>
+
+    <clipPath id="cardClip">
+      <rect x="1" y="1" width="1198" height="318" rx="18"/>
+    </clipPath>
+
+    <style>
+      .pulse-line {
+        stroke-dasharray: 1400;
+        stroke-dashoffset: 1400;
+        animation: drawPulse 4.2s linear infinite;
+      }
+      .pulse-echo {
+        stroke-dasharray: 1400;
+        stroke-dashoffset: 1400;
+        animation: drawPulse 4.2s linear infinite 0.35s;
+      }
+      .live-dot {
+        animation: blinkDot 2.2s ease-in-out infinite;
+      }
+      .live-ring {
+        transform-origin: 86px 76px;
+        animation: expandRing 2.2s cubic-bezier(0.24, 0, 0.38, 1) infinite;
+      }
+      .cursor {
+        animation: blinkCursor 1.05s steps(2, start) infinite;
+      }
+      .scan-bar {
+        animation: scanMove 6.5s ease-in-out infinite;
+      }
+      @keyframes drawPulse {
+        0% { stroke-dashoffset: 1400; opacity: 0.2; }
+        15% { opacity: 1; }
+        80% { opacity: 0.9; }
+        100% { stroke-dashoffset: -1400; opacity: 0; }
+      }
+      @keyframes blinkDot {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.45; }
+      }
+      @keyframes expandRing {
+        0% { transform: scale(0.8); opacity: 0.75; }
+        75%, 100% { transform: scale(2.4); opacity: 0; }
+      }
+      @keyframes blinkCursor {
+        0%, 49% { opacity: 1; }
+        50%, 100% { opacity: 0; }
+      }
+      @keyframes scanMove {
+        0% { transform: translateX(-220px); opacity: 0; }
+        15% { opacity: 0.16; }
+        85% { opacity: 0.16; }
+        100% { transform: translateX(1320px); opacity: 0; }
+      }
+    </style>
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+    <!-- Base & Atmosphere -->
+    <rect width="1200" height="320" fill="url(#bgGrad)"/>
+    <rect width="1200" height="320" fill="url(#dotGrid)"/>
+    <rect width="1200" height="320" fill="url(#glowLeft)"/>
+    <rect width="1200" height="320" fill="url(#glowRight)"/>
+
+    <!-- Subtle Animated Scan Beam -->
+    <rect class="scan-bar" x="0" y="0" width="180" height="320" fill="url(#pulseStroke)" opacity="0.06"/>
+
+    <!-- Status Pill Top Left -->
+    <rect x="64" y="58" width="248" height="36" rx="18" fill="#18181B" stroke="#27272A" stroke-width="1"/>
+    <circle class="live-ring" cx="86" cy="76" r="5" fill="none" stroke="#10B981" stroke-width="1.5"/>
+    <circle class="live-dot" cx="86" cy="76" r="4.5" fill="#10B981"/>
+    <text x="104" y="80" fill="#D4D4D8" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" font-weight="600" letter-spacing="1.2">
+      OPEN-SOURCE STUDIO
+    </text>
+
+    <!-- Right-side Terminal Metadata Pill -->
+    <rect x="920" y="58" width="216" height="36" rx="10" fill="#111114" stroke="#27272A" stroke-width="1"/>
+    <text x="938" y="80" fill="#71717A" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12">
+      $ <tspan fill="#E4E4E7">ship</tspan> <tspan fill="#10B981">--fast</tspan> <tspan fill="#38BDF8">--clean</tspan>
+    </text>
+
+    <!-- Main Brand Lockup -->
+    <text x="64" y="168" fill="#FAFAFA" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="62" font-weight="800" letter-spacing="-1.5">
+      0003<tspan fill="#71717A" font-weight="300"> / </tspan><tspan fill="#E4E4E7">TEAM</tspan>
+    </text>
+    <rect class="cursor" x="454" y="122" width="12" height="50" rx="2" fill="#10B981"/>
+
+    <!-- Subtitle -->
+    <text x="66" y="208" fill="#A1A1AA" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="18.5" font-weight="400">
+      Building fast, serverless web tools, developer utilities &amp; multi-platform software.
+    </text>
+
+    <!-- Baseline Static Signal Track -->
+    <path d="M 0 268 L 280 268 L 302 268 L 320 248 L 336 290 L 354 226 L 372 282 L 388 268 L 760 268 L 782 268 L 798 250 L 814 286 L 832 234 L 848 278 L 864 268 L 1200 268"
+          fill="none" stroke="#27272A" stroke-width="1.5"/>
+
+    <!-- Animated Signal Pulse -->
+    <path class="pulse-line"
+          d="M 0 268 L 280 268 L 302 268 L 320 248 L 336 290 L 354 226 L 372 282 L 388 268 L 760 268 L 782 268 L 798 250 L 814 286 L 832 234 L 848 278 L 864 268 L 1200 268"
+          fill="none" stroke="url(#pulseStroke)" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+    <path class="pulse-echo"
+          d="M 0 268 L 280 268 L 302 268 L 320 248 L 336 290 L 354 226 L 372 282 L 388 268 L 760 268 L 782 268 L 798 250 L 814 286 L 832 234 L 848 278 L 864 268 L 1200 268"
+          fill="none" stroke="#10B981" stroke-opacity="0.28" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <!-- Footer Micro Metadata -->
+    <text x="66" y="300" fill="#52525B" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" letter-spacing="0.6">
+      CLOUDFLARE WORKERS · TYPESCRIPT · REACT · ANDROID · AUTOMATION
+    </text>
+    <text x="1134" y="300" text-anchor="end" fill="#52525B" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5">
+      ali0003.ir
+    </text>
+  </g>
+
+  <!-- Crisp Outer Border -->
+  <rect x="1" y="1" width="1198" height="318" rx="18" fill="none" stroke="#27272A" stroke-width="1.2"/>
+</svg>
