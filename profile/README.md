@@ -20,16 +20,27 @@
 
 ---
 
-### Featured Open-Source Project
+### Featured Open-Source Projects
 
 <table>
   <tr>
-    <td width="100%">
-      <a href="https://github.com/0003-team/pulse-edge"><b>⚡ PulseEdge</b></a> — <code>Cloudflare Workers</code> · <code>D1</code> · <code>React 19</code> · <code>TypeScript</code>
+    <td width="50%" valign="top">
+      <a href="https://github.com/0003-team/pulse-edge"><b>⚡ PulseEdge</b></a>
+      <br />
+      <code>Cloudflare Workers</code> · <code>D1</code> · <code>React 19</code>
       <br /><br />
-      Serverless Uptime, Heartbeat, API &amp; Status Monitoring Platform running 100% free on Cloudflare's Edge — featuring 90-day uptime bars, Resend email alerts, scheduled maintenance windows, embeddable status widgets, SVG badges, RSS feeds, and bilingual EN/FA RTL support.
+      Serverless Uptime, Heartbeat, API &amp; Status Monitoring Platform running 100% free on Cloudflare's Edge — with 90-day uptime bars, Resend email alerts, maintenance windows, embeddable widgets, SVG badges &amp; RSS.
       <br /><br />
       <a href="https://github.com/0003-team/pulse-edge">View Repository →</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/0003-team/snaplink"><b>🔗 SnapLink</b></a>
+      <br />
+      <code>Cloudflare Workers</code> · <code>D1</code> · <code>QR Code</code>
+      <br /><br />
+      Serverless Edge URL Shortener with custom slugs, PBKDF2 password-protected links, expiry &amp; click limits, offline SVG/PNG QR code generator, and real-time 14-day click analytics.
+      <br /><br />
+      <a href="https://github.com/0003-team/snaplink">View Repository →</a>
     </td>
   </tr>
 </table>
