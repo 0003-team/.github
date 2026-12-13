@@ -24,23 +24,32 @@
 
 <table>
   <tr>
-    <td width="50%" valign="top">
+    <td width="33.3%" valign="top">
       <a href="https://github.com/0003-team/pulse-edge"><b>⚡ PulseEdge</b></a>
       <br />
-      <code>Cloudflare Workers</code> · <code>D1</code> · <code>React 19</code>
+      <code>Workers</code> · <code>D1</code> · <code>React</code>
       <br /><br />
-      Serverless Uptime, Heartbeat, API &amp; Status Monitoring Platform running 100% free on Cloudflare's Edge — with 90-day uptime bars, Resend email alerts, maintenance windows, embeddable widgets, SVG badges &amp; RSS.
+      Serverless Uptime, Heartbeat &amp; API Monitoring Platform with 90-day bars, Resend alerts, maintenance windows &amp; SVG badges.
       <br /><br />
-      <a href="https://github.com/0003-team/pulse-edge">View Repository →</a>
+      <a href="https://github.com/0003-team/pulse-edge">View Repo →</a>
     </td>
-    <td width="50%" valign="top">
+    <td width="33.3%" valign="top">
       <a href="https://github.com/0003-team/snaplink"><b>🔗 SnapLink</b></a>
       <br />
-      <code>Cloudflare Workers</code> · <code>D1</code> · <code>QR Code</code>
+      <code>Workers</code> · <code>D1</code> · <code>QR</code>
       <br /><br />
-      Serverless Edge URL Shortener with custom slugs, PBKDF2 password-protected links, expiry &amp; click limits, offline SVG/PNG QR code generator, and real-time 14-day click analytics.
+      Serverless Edge URL Shortener with custom slugs, PBKDF2 password locks, expiry, offline QR codes &amp; 14-day click analytics.
       <br /><br />
-      <a href="https://github.com/0003-team/snaplink">View Repository →</a>
+      <a href="https://github.com/0003-team/snaplink">View Repo →</a>
+    </td>
+    <td width="33.3%" valign="top">
+      <a href="https://github.com/0003-team/pdfvault"><b>📄 PDFVault</b></a>
+      <br />
+      <code>100% Offline</code> · <code>Zero Upload</code>
+      <br /><br />
+      Privacy-first browser PDF suite with 10 tools: Merge, Split, Protect, Unlock, Compress, Watermark, Page Numbers, Convert &amp; Clean.
+      <br /><br />
+      <a href="https://github.com/0003-team/pdfvault">View Repo →</a>
     </td>
   </tr>
 </table>
