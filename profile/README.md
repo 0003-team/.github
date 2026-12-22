@@ -24,35 +24,17 @@
 
 <table>
   <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/0003-team/pulse-edge"><b>⚡ PulseEdge</b></a>
+    <td colspan="2" valign="top">
+      <a href="https://github.com/0003-team/speed3"><b>🛡️ speedthree</b></a> &nbsp;<code>FLAGSHIP</code>
       <br />
-      <code>Cloudflare Workers</code> · <code>D1</code> · <code>React 19</code>
+      <code>Windows .NET 4.8</code> · <code>WFP Firewall</code> · <code>DNS Switcher</code> · <code>Zero Dependencies</code>
       <br /><br />
-      Serverless Uptime, Heartbeat &amp; API Monitoring Platform with 90-day bars, Resend alerts, maintenance windows &amp; SVG badges.
+      Native Windows network monitor, per-app offline usage logger, kernel-level Windows Filtering Platform (WFP) firewall, DNS switcher with parallel UDP benchmarking, taskbar speed widget &amp; Public IP diagnostics.
       <br /><br />
-      <a href="https://github.com/0003-team/pulse-edge">View Repo →</a>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/0003-team/snaplink"><b>🔗 SnapLink</b></a>
-      <br />
-      <code>Cloudflare Workers</code> · <code>D1</code> · <code>QR Code</code>
-      <br /><br />
-      Serverless Edge URL Shortener with custom slugs, PBKDF2 password locks, expiry, offline QR codes &amp; 14-day click analytics.
-      <br /><br />
-      <a href="https://github.com/0003-team/snaplink">View Repo →</a>
+      <a href="https://github.com/0003-team/speed3">View Repo →</a> &nbsp;·&nbsp; <a href="https://github.com/0003-team/speed3/releases/latest">Download .EXE →</a>
     </td>
   </tr>
   <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/0003-team/pdfvault"><b>📄 PDFVault</b></a>
-      <br />
-      <code>100% Offline</code> · <code>Zero Upload</code> · <code>Browser</code>
-      <br /><br />
-      Privacy-first browser PDF suite with 10 tools: Merge, Split, Protect, Unlock, Compress, Watermark, Page Numbers, Convert &amp; Clean.
-      <br /><br />
-      <a href="https://github.com/0003-team/pdfvault">View Repo →</a>
-    </td>
     <td width="50%" valign="top">
       <a href="https://github.com/0003-team/filoo"><b>🖥️ Filoo</b></a>
       <br />
@@ -62,6 +44,35 @@
       <br /><br />
       <a href="https://github.com/0003-team/filoo">View Repo →</a>
     </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/0003-team/pulse-edge"><b>⚡ PulseEdge</b></a>
+      <br />
+      <code>Cloudflare Workers</code> · <code>D1</code> · <code>React 19</code>
+      <br /><br />
+      Serverless Uptime, Heartbeat &amp; API Monitoring Platform with 90-day bars, Resend alerts, maintenance windows &amp; SVG badges.
+      <br /><br />
+      <a href="https://github.com/0003-team/pulse-edge">View Repo →</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/0003-team/snaplink"><b>🔗 SnapLink</b></a>
+      <br />
+      <code>Cloudflare Workers</code> · <code>D1</code> · <code>QR Code</code>
+      <br /><br />
+      Serverless Edge URL Shortener with custom slugs, PBKDF2 password locks, expiry, offline QR codes &amp; 14-day click analytics.
+      <br /><br />
+      <a href="https://github.com/0003-team/snaplink">View Repo →</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/0003-team/pdfvault"><b>📄 PDFVault</b></a>
+      <br />
+      <code>100% Offline</code> · <code>Zero Upload</code> · <code>Browser</code>
+      <br /><br />
+      Privacy-first browser PDF suite with 10 tools: Merge, Split, Protect, Unlock, Compress, Watermark, Page Numbers, Convert &amp; Clean.
+      <br /><br />
+      <a href="https://github.com/0003-team/pdfvault">View Repo →</a>
+    </td>
   </tr>
 </table>
 
@@ -70,6 +81,8 @@
 ### Core Stack
 
 <p align="left">
+  <img src="https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white" alt="C#" />
+  <img src="https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt=".NET" />
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
   <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
   <img src="https://img.shields.io/badge/Cloudflare%20Workers-F38020?style=flat-square&logo=cloudflareworkers&logoColor=white" alt="Cloudflare Workers" />
